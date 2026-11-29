@@ -1,6 +1,6 @@
 # I Joined a Roblox Server With Only One Player...
 
-A production-ready plan for a 9:16 Roblox psychological-horror short. The package includes the selected-voice narration (`voiceover_edit.wav`), its untouched source (`voiceover_raw.wav`), synchronized subtitle draft (`subtitles.srt`), and a one-row-per-second edit map (`timeline.csv`). No gameplay footage was supplied or generated, so this is **not a rendered MP4**. The visual prompts and assembly notes below are for capturing or generating original Roblox-style scenes.
+A production-ready plan for a 9:16 Roblox psychological-horror short. The package includes the clean voiceover script (`narration_script.txt`), timeline-ready MP3 (`voiceover.mp3`) and WAV (`voiceover_edit.wav`), untouched WAV source (`voiceover_raw.wav`), synchronized subtitle draft (`subtitles.srt`), and a one-row-per-second edit map (`timeline.csv`). No gameplay footage was supplied or generated, so this is **not a rendered MP4**. The visual prompts and assembly notes below are for capturing or generating original Roblox-style scenes.
 
 ## Delivery spec
 
@@ -9,7 +9,7 @@ A production-ready plan for a 9:16 Roblox psychological-horror short. The packag
 - **Look:** Roblox-native blocky silhouettes and proportions, rendered with restrained cinematic lighting; keep it unmistakably Roblox, not photoreal human horror.
 - **Title:** *I Joined a Roblox Server With Only One Player...*
 - **Ending:** a sudden figure reveal, hard cut to black, and no audio after the impact tail is cut.
-- **Files:** `voiceover_edit.wav` is the timeline-ready narration. `voiceover_raw.wav` is the original unaltered generated take. The edited WAV has intentional silence inserted for two suspense holds and a final black tail; those silences are part of the 57.84-second runtime.
+- **Files:** `voiceover.mp3` is a standard 128 kb/s mono MP3 at 24 kHz, ready to import; `voiceover_edit.wav` is the timeline-ready PCM master and `voiceover_raw.wav` is the unaltered source take. The edit-ready versions include intentional silence for suspense holds and the final black tail; total runtime is 57.84 seconds.
 
 ## Original script / full narration
 
